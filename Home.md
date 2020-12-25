@@ -1,1 +1,1 @@
-Welcome to the thesims wiki!
+https://pastebin.com/XFWy3USP
