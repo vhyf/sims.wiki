@@ -19,4 +19,3 @@ https://sims.tarac.nl/the-sims-4/access-to-sims-4-gallery/
 3. Найдите строчку (Ctrl+F), включающую слова "option ObjectQuality" (без кавычек).
 4. Найдите после этой строчки "setting $High", если у вас в игре высокие настройки текстур, или "setting $medium", если они средние.
 5. В строчке "prop $ConfigGroup TextureSizeThreshold 1024" измените 1024 на 2048.
-После этого качество текстур в вашей игре вернётся к их прежнему состоянию.
