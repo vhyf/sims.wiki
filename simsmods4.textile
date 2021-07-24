@@ -19,9 +19,15 @@ https://docs.google.com/spreadsheets/d/1egk3MEMUjMX-VoOsCWlzwHEnfcTnxHScI1HuRIsz
 https://www.reddit.com/r/TS4_Rebels/
 https://amlgames.com/forums/forum/32-sims-4/
 
-Модельки для CAS от жирух
+Кастомный контент
 https://www.thesimsresource.com/
 https://www.tumblr.com/tagged/sims-4-custom-content?sort=top
+http://modthesims.info/browse.php?gs=4
+https://www.tumblr.com/tagged/s4cc
+https://www.tumblr.com/tagged/ts4cc
+tiny.cc/TS4_Links
+tiny.cc/TS4_Links_1
+http://paysites.mustbedestroyed.org/booty/
 
 Сборки:
 Patreon-контент — http://paysites.mustbedestroyed.org/booty/
@@ -101,6 +107,4 @@ http://sims4studio.com/post/86270
 Врубаешь игру. Если все сделал правильно, должно вылететь окошко о скриптовых модах. Если же нужный мод не работает или работает неправильно, проверь совместимость его с твоей версией игры (на момент написания 1.25 у пиратки и 1.27 у ориджиновской) и установи необходимую версию мода.
 
 Как качать из галереи
-Бесплатно можно накатить только create-a-sim, этой штукой можно просматривать галерею, но сохранить ничего не можешь.
-Если совсем уж позарез требуется что-то из галереи достать, есть решение: за 10 рублей покупаешь на плати.ру аккаунт ориджина с четвёркой, ставишь его.
-Он сам находит пиратку, за полчаса обновляет её до лицензионной версии. Запускаешь, качаешь из галереи что нужно. Затем выключаешь ориджин и переустанавливаешь игру/восстанавливаешь из заранее сделанного бэкапа. Скачанное из галереи сохраняется в папке Tray.
+Скрипт галереи для четверки — https://anadius.github.io/sims-4-tools/gallery.html
